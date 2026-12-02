@@ -18,8 +18,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0(supports-color@5.5.0)
       user-agents:
-        specifier: ^1.1.675
-        version: 1.1.675
+        specifier: ^2.1.262
+        version: 2.1.262
     devDependencies:
       '@types/cors':
         specifier: ^2.8.19
@@ -694,8 +694,8 @@ packages:
     resolution: {integrity: sha512-pjy2bYhSsufwWlKwPc+l3cN7+wuJlK6uz0YdJEOlQDbl6jo/YlPi4mb8agUkVC8BF7V8NuzeyPNqRksA3hztKQ==}
     engines: {node: '>= 0.8'}
 
-  user-agents@1.1.675:
-    resolution: {integrity: sha512-ZQnegGfKf083joYjEZuLgjJtpDHW5IhOXWCw/25yx82ZvctDcYp/PQsWNShH4Dq00SuDYaPm0qndVBn6axBpvA==}
+  user-agents@2.1.262:
+    resolution: {integrity: sha512-NorQnU+vWnbOPPmMXuGyLfhHVaW9JeevvF9sdItCIvZD/M7cAADOBvhSHi8AiyFCUZtKy/rBlMER9XOqolxM1w==}
     engines: {node: '>=18'}
 
   v8-compile-cache-lib@3.0.1:
@@ -1364,7 +1364,7 @@ snapshots:
 
   unpipe@1.0.0: {}
 
-  user-agents@1.1.675: {}
+  user-agents@2.1.262: {}
 
   v8-compile-cache-lib@3.0.1: {}
 
