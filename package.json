@@ -12,7 +12,7 @@
     "axios": "^1.22.0",
     "cors": "^2.8.6",
     "express": "^5.3.0",
-    "user-agents": "^2.1.262"
+    "user-agents": "^2.1.272"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
